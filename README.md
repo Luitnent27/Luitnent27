@@ -1,13 +1,14 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=luitnent27&label=Profile%20views&color=0e75b6&style=flat" alt="luitnent27" /> </p>
 
-![Radhika Malpani (2)](https://github.com/RadhikaMalpani1702/RadhikaMalpani1702/assets/163530398/ccfabad9-f3b1-47fe-b612-2ac18da6b240)
+## <img src="https://github.com/Luitnent27/Luitnent27/blob/main/image2.jpeg">
+
 
 <h1 align="center">Hi there <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="35px"> I'm Uday Pratap Singh </h1>
 <h3 align="center">A Passionate Java Full Stack/Web developer | Software Engineer Enthusiast</h3>
 
 <br/>
 
-<img align="right" alt="coding" width="400"  src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
+<img align="right" alt="coding" width="400"  src="https://github.com/Luitnent27/Luitnent27/blob/main/gif13.gif">
 
 
 - 🔭 I’m currently working as *Open Source Contributor*
@@ -96,7 +97,7 @@
 <table width="100%" align="center">
 <tr>
 <td>
-  <img width="400em" src="https://github-readme-stats.vercel.app/api?username=luitnent27&show_icons=true&locale=en&theme=ambient_gradient" alt="GitHub Stats"/>
+  <img width="150em" src="https://github.com/Luitnent27/Luitnent27/blob/main/github_PNG20.jpg" alt="GitHub Stats"/>
 </td>
 <td>
   <img width="420em" src="https://github-readme-streak-stats.herokuapp.com/?user=luitnent27&theme=ambient_gradient" alt="Streak Stats"/>
