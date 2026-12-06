@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=luitnent27&label=Profile%20views&color=0e75b6&style=flat" alt="luitnent27" /> </p>
 
-## <img src="https://github.com/Luitnent27/Luitnent27/blob/main/image2.jpeg">
+## <img src="https://github.com/Luitnent27/Luitnent27/blob/main/image3.jpeg" width ="900">
 
 
 <h1 align="center">Hi there <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="35px"> I'm Uday Pratap Singh </h1>
